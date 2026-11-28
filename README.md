@@ -87,7 +87,7 @@ I'm **Shayan Chakraborty** (`@Lostshayan`), a Web Developer passionate about cra
 <br />
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Lostshayan&theme=tokyonight" width="85%" alt="Contribution Activity Graph" />
+  <img src="./assets/activity-graph.svg" width="95%" alt="Contribution Activity Graph" />
 </div>
 
 ---
