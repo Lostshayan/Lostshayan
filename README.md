@@ -74,8 +74,8 @@ I'm **Shayan Chakraborty** (`@Lostshayan`), a Web Developer passionate about cra
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Lostshayan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=818cf8&icon_color=6366f1&text_color=e2e8f0" alt="Lostshayan's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lostshayan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=818cf8&text_color=e2e8f0" alt="Top Languages" />
+  <img height="175" src="./assets/stats-card.svg" alt="Lostshayan's GitHub Stats" />
+  <img height="175" src="./assets/top-langs.svg" alt="Top Languages" />
 </div>
 
 <br />

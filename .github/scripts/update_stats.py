@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Fetch GitHub contributions via GraphQL and generate a tokyonight SVG activity graph."""
+"""Fetch GitHub stats via GraphQL and generate tokyonight SVG cards."""
 
 import json
 import os
@@ -8,11 +8,29 @@ from datetime import datetime, timezone
 
 USERNAME = os.environ.get("GH_USERNAME", "Lostshayan")
 TOKEN = os.environ.get("GH_TOKEN", "")
-OUTPUT_PATH = os.environ.get("OUTPUT_PATH", "assets/activity-graph.svg")
+OUTPUT_DIR = os.environ.get("OUTPUT_DIR", "assets")
 
 QUERY = """
 query($login: String!) {
   user(login: $login) {
+    repositoriesContributedTo(first: 1, contributionTypes: [COMMIT, PULL_REQUEST, ISSUE, REPOSITORY]) {
+      totalCount
+    }
+    repositories(first: 100, ownerAffiliations: OWNER, isFork: false, orderBy: {field: UPDATED_AT, direction: DESC}) {
+      totalCount
+      nodes {
+        stargazerCount
+        languages(first: 10, orderBy: {field: SIZE, direction: DESC}) {
+          edges {
+            size
+            node {
+              name
+              color
+            }
+          }
+        }
+      }
+    }
     contributionsCollection {
       totalCommitContributions
       totalPullRequestContributions
@@ -34,7 +52,7 @@ query($login: String!) {
 """
 
 
-def fetch_contributions(username: str, token: str) -> dict:
+def fetch_profile_data(username: str, token: str) -> dict:
     payload = json.dumps({"query": QUERY, "variables": {"login": username}}).encode("utf-8")
     req = urllib.request.Request(
         "https://api.github.com/graphql",
@@ -50,7 +68,7 @@ def fetch_contributions(username: str, token: str) -> dict:
         data = json.loads(resp.read().decode("utf-8"))
     if "errors" in data:
         raise RuntimeError(f"GraphQL error: {data['errors']}")
-    return data["data"]["user"]["contributionsCollection"]
+    return data["data"]["user"]
 
 
 def compute_streaks(days: list[dict]) -> tuple[int, int]:
@@ -65,7 +83,6 @@ def compute_streaks(days: list[dict]) -> tuple[int, int]:
         else:
             running = 0
 
-    # Current streak: allow today to have 0 commits if yesterday had > 0
     current = 0
     idx = len(days) - 1
     if idx >= 0 and days[idx]["contributionCount"] == 0:
@@ -77,7 +94,8 @@ def compute_streaks(days: list[dict]) -> tuple[int, int]:
     return current, longest
 
 
-def render_svg(stats: dict) -> str:
+def render_activity_svg(user: dict) -> str:
+    stats = user["contributionsCollection"]
     cal = stats["contributionCalendar"]
     total = cal["totalContributions"]
     weeks = cal["weeks"]
@@ -107,7 +125,6 @@ def render_svg(stats: dict) -> str:
     )
     area_path = f"{line_path} L {points[-1][0]:.1f} {chart_bottom} L {points[0][0]:.1f} {chart_bottom} Z"
 
-    # Y-axis gridlines (3 levels)
     grid_lines = []
     for frac in (0.0, 0.5, 1.0):
         gy = chart_bottom - frac * chart_h
@@ -119,7 +136,6 @@ def render_svg(stats: dict) -> str:
             f'fill="#64748b" font-size="10" font-family="system-ui, -apple-system, sans-serif">{gval}</text>'
         )
 
-    # Month labels along X-axis
     month_labels = []
     last_month = ""
     for i, w in enumerate(weeks):
@@ -170,15 +186,122 @@ def render_svg(stats: dict) -> str:
 """
 
 
+def render_stats_svg(user: dict) -> str:
+    cc = user["contributionsCollection"]
+    repos = user["repositories"]["nodes"]
+    total_stars = sum(r["stargazerCount"] for r in repos)
+    total_commits = cc["totalCommitContributions"] + cc["restrictedContributionsCount"]
+    total_prs = cc["totalPullRequestContributions"]
+    total_issues = cc["totalIssueContributions"]
+    contributed_to = user["repositoriesContributedTo"]["totalCount"]
+
+    rows = [
+        ("Total Stars Earned", str(total_stars), "#fbbf24"),
+        ("Total Commits (1Y)", str(total_commits), "#818cf8"),
+        ("Total PRs", str(total_prs), "#34d399"),
+        ("Total Issues", str(total_issues), "#f472b6"),
+        ("Contributed To", str(contributed_to), "#38bdf8"),
+    ]
+
+    width = 430
+    height = 195
+    items_svg = []
+    for i, (label, value, dot_color) in enumerate(rows):
+        y = 70 + i * 24
+        items_svg.append(
+            f'<circle cx="28" cy="{y - 4}" r="4" fill="{dot_color}" />'
+            f'<text x="42" y="{y}" fill="#cbd5e1" font-size="13" font-weight="500" font-family="system-ui, -apple-system, sans-serif">{label}</text>'
+            f'<text x="{width - 28}" y="{y}" text-anchor="end" fill="#f8fafc" font-size="13" font-weight="700" font-family="system-ui, -apple-system, sans-serif">{value}</text>'
+        )
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
+  <rect width="{width}" height="{height}" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+  <text x="24" y="34" fill="#818cf8" font-size="16" font-weight="700" font-family="system-ui, -apple-system, sans-serif">
+    {USERNAME}'s GitHub Stats
+  </text>
+  <line x1="24" y1="46" x2="{width - 24}" y2="46" stroke="#1e293b" stroke-width="1" />
+  {''.join(items_svg)}
+</svg>
+"""
+
+
+def render_top_langs_svg(user: dict) -> str:
+    lang_totals: dict[str, dict] = {}
+    for repo in user["repositories"]["nodes"]:
+        for edge in repo["languages"]["edges"]:
+            name = edge["node"]["name"]
+            color = edge["node"]["color"] or "#818cf8"
+            size = edge["size"]
+            if name not in lang_totals:
+                lang_totals[name] = {"size": 0, "color": color}
+            lang_totals[name]["size"] += size
+
+    sorted_langs = sorted(lang_totals.items(), key=lambda x: x[1]["size"], reverse=True)[:6]
+    total_bytes = sum(v["size"] for _, v in sorted_langs) or 1
+
+    width = 390
+    height = 195
+    bar_x = 24
+    bar_y = 58
+    bar_w = width - 48
+    bar_h = 10
+
+    bar_segments = []
+    cur_x = float(bar_x)
+    for _, info in sorted_langs:
+        seg_w = (info["size"] / total_bytes) * bar_w
+        bar_segments.append(
+            f'<rect x="{cur_x:.2f}" y="{bar_y}" width="{max(seg_w, 1):.2f}" height="{bar_h}" fill="{info["color"]}" />'
+        )
+        cur_x += seg_w
+
+    legend_svg = []
+    for i, (name, info) in enumerate(sorted_langs):
+        pct = (info["size"] / total_bytes) * 100
+        col = i % 2
+        row = i // 2
+        lx = 26 + col * 176
+        ly = 96 + row * 28
+        legend_svg.append(
+            f'<circle cx="{lx}" cy="{ly - 4}" r="5" fill="{info["color"]}" />'
+            f'<text x="{lx + 12}" y="{ly}" fill="#e2e8f0" font-size="12" font-family="system-ui, -apple-system, sans-serif">'
+            f'{name} <tspan fill="#94a3b8">{pct:.1f}%</tspan></text>'
+        )
+
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="{bar_x}" y="{bar_y}" width="{bar_w}" height="{bar_h}" rx="5" />
+    </clipPath>
+  </defs>
+  <rect width="{width}" height="{height}" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+  <text x="24" y="34" fill="#818cf8" font-size="16" font-weight="700" font-family="system-ui, -apple-system, sans-serif">
+    Most Used Languages
+  </text>
+  <g clip-path="url(#barClip)">
+    {''.join(bar_segments)}
+  </g>
+  {''.join(legend_svg)}
+</svg>
+"""
+
+
 def main() -> None:
     if not TOKEN:
         raise SystemExit("GH_TOKEN is required")
-    stats = fetch_contributions(USERNAME, TOKEN)
-    svg = render_svg(stats)
-    os.makedirs(os.path.dirname(OUTPUT_PATH), exist_ok=True)
-    with open(OUTPUT_PATH, "w", encoding="utf-8") as f:
-        f.write(svg)
-    print(f"Generated {OUTPUT_PATH} (total={stats['contributionCalendar']['totalContributions']})")
+    user = fetch_profile_data(USERNAME, TOKEN)
+    os.makedirs(OUTPUT_DIR, exist_ok=True)
+
+    files = {
+        "activity-graph.svg": render_activity_svg(user),
+        "stats-card.svg": render_stats_svg(user),
+        "top-langs.svg": render_top_langs_svg(user),
+    }
+    for filename, content in files.items():
+        path = os.path.join(OUTPUT_DIR, filename)
+        with open(path, "w", encoding="utf-8") as f:
+            f.write(content)
+        print(f"Generated {path}")
 
 
 if __name__ == "__main__":
