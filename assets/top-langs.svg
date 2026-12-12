@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="195" viewBox="0 0 390 195">
+  <defs>
+    <clipPath id="barClip">
+      <rect x="24" y="58" width="342" height="10" rx="5" />
+    </clipPath>
+  </defs>
+  <rect width="390" height="195" rx="12" fill="#0f172a" stroke="#1e293b" stroke-width="1.5" />
+  <text x="24" y="34" fill="#818cf8" font-size="16" font-weight="700" font-family="system-ui, -apple-system, sans-serif">
+    Most Used Languages
+  </text>
+  <g clip-path="url(#barClip)">
+    <rect x="24.00" y="58" width="120.88" height="10" fill="#f1e05a" /><rect x="144.88" y="58" width="95.84" height="10" fill="#3178c6" /><rect x="240.72" y="58" width="57.72" height="10" fill="#663399" /><rect x="298.44" y="58" width="48.82" height="10" fill="#e34c26" /><rect x="347.26" y="58" width="9.67" height="10" fill="#3572A5" /><rect x="356.93" y="58" width="9.07" height="10" fill="#dea584" />
+  </g>
+  <circle cx="26" cy="92" r="5" fill="#f1e05a" /><text x="38" y="96" fill="#e2e8f0" font-size="12" font-family="system-ui, -apple-system, sans-serif">JavaScript <tspan fill="#94a3b8">35.3%</tspan></text><circle cx="202" cy="92" r="5" fill="#3178c6" /><text x="214" y="96" fill="#e2e8f0" font-size="12" font-family="system-ui, -apple-system, sans-serif">TypeScript <tspan fill="#94a3b8">28.0%</tspan></text><circle cx="26" cy="120" r="5" fill="#663399" /><text x="38" y="124" fill="#e2e8f0" font-size="12" font-family="system-ui, -apple-system, sans-serif">CSS <tspan fill="#94a3b8">16.9%</tspan></text><circle cx="202" cy="120" r="5" fill="#e34c26" /><text x="214" y="124" fill="#e2e8f0" font-size="12" font-family="system-ui, -apple-system, sans-serif">HTML <tspan fill="#94a3b8">14.3%</tspan></text><circle cx="26" cy="148" r="5" fill="#3572A5" /><text x="38" y="152" fill="#e2e8f0" font-size="12" font-family="system-ui, -apple-system, sans-serif">Python <tspan fill="#94a3b8">2.8%</tspan></text><circle cx="202" cy="148" r="5" fill="#dea584" /><text x="214" y="152" fill="#e2e8f0" font-size="12" font-family="system-ui, -apple-system, sans-serif">Rust <tspan fill="#94a3b8">2.7%</tspan></text>
+</svg>
