@@ -1,0 +1,63 @@
+name: Update Developer's Room
+
+on:
+  schedule:
+    # Regenerate every 2 hours so weather and GitHub activity stay fresh
+    - cron: "0 */2 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "developer-room/src/**"
+      - "developer-room/assets/**"
+      - "developer-room/config/**"
+      - ".github/workflows/update-room.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-developer-room
+  cancel-in-progress: true
+
+jobs:
+  build-room:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate animated room SVG
+        working-directory: developer-room
+        env:
+          # Automatically provided by GitHub Actions — never written to any file
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # Optional: add OPENWEATHER_API_KEY repo secret to use OpenWeatherMap instead of Open-Meteo
+          OPENWEATHER_API_KEY: ${{ secrets.OPENWEATHER_API_KEY }}
+        run: |
+          python3 src/room_generator.py --force-refresh
+
+      - name: Run SVG & data validation checks
+        working-directory: developer-room
+        run: |
+          python3 test_room.py
+
+      - name: Commit updated room and cache if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add developer-room/generated/room.svg developer-room/cache/weather.json developer-room/cache/github.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update developer room SVG [skip ci]"
+            git push
+          fi

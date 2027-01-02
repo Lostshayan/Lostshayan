@@ -1,0 +1,231 @@
+{
+  "username": "Lostshayan",
+  "profile_url": "https://github.com/Lostshayan",
+  "public_repos": 18,
+  "total_contributions": 501,
+  "total_stars": 3,
+  "top_languages": [
+    "JavaScript",
+    "TypeScript",
+    "HTML"
+  ],
+  "latest_repo": {
+    "name": "UdyamSetu",
+    "url": "https://github.com/Lostshayan/UdyamSetu",
+    "description": "",
+    "language": "TypeScript",
+    "stars": 0,
+    "pushed_at": "2027-01-02T07:02:21Z",
+    "is_fork": false
+  },
+  "latest_commit": {
+    "sha": "3b1d7e9",
+    "message": "Add all 35 Assam districts, Sribhumi rename, and expanded city parser",
+    "date": "JAN 02",
+    "repo_name": "UdyamSetu",
+    "url": "https://github.com/Lostshayan/UdyamSetu/commit/3b1d7e9dd85058ce60835ea2209e408e9f7099d4"
+  },
+  "repos": [
+    {
+      "name": "UdyamSetu",
+      "url": "https://github.com/Lostshayan/UdyamSetu",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed_at": "2027-01-02T07:02:21Z",
+      "is_fork": false
+    },
+    {
+      "name": "Lostshayan",
+      "url": "https://github.com/Lostshayan/Lostshayan",
+      "description": "",
+      "language": "",
+      "stars": 0,
+      "pushed_at": "2027-01-02T03:49:33Z",
+      "is_fork": false
+    },
+    {
+      "name": "Music-app",
+      "url": "https://github.com/Lostshayan/Music-app",
+      "description": "Cross-platform music streaming app for macOS, Windows & Android \u2014 built with Tauri v2, Rust, Next.js & Supabase.",
+      "language": "TypeScript",
+      "stars": 1,
+      "pushed_at": "2027-01-01T17:47:09Z",
+      "is_fork": false
+    },
+    {
+      "name": "Pokellion",
+      "url": "https://github.com/Lostshayan/Pokellion",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed_at": "2026-12-27T13:48:13Z",
+      "is_fork": false
+    },
+    {
+      "name": "SecondBrain",
+      "url": "https://github.com/Lostshayan/SecondBrain",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed_at": "2026-12-13T17:49:52Z",
+      "is_fork": false
+    },
+    {
+      "name": "poke-todo",
+      "url": "https://github.com/Lostshayan/poke-todo",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed_at": "2026-12-10T13:50:22Z",
+      "is_fork": false
+    },
+    {
+      "name": "Lostshayan.github.io",
+      "url": "https://github.com/Lostshayan/Lostshayan.github.io",
+      "description": "",
+      "language": "",
+      "stars": 0,
+      "pushed_at": "2026-12-06T10:37:06Z",
+      "is_fork": false
+    },
+    {
+      "name": "Imposter",
+      "url": "https://github.com/Lostshayan/Imposter",
+      "description": "",
+      "language": "TypeScript",
+      "stars": 0,
+      "pushed_at": "2026-12-06T06:11:31Z",
+      "is_fork": false
+    },
+    {
+      "name": "chill",
+      "url": "https://github.com/Lostshayan/chill",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 2,
+      "pushed_at": "2026-12-02T05:10:36Z",
+      "is_fork": false
+    },
+    {
+      "name": "Literary-canvas",
+      "url": "https://github.com/Lostshayan/Literary-canvas",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-26T13:10:05Z",
+      "is_fork": false
+    },
+    {
+      "name": "Chroma_lens",
+      "url": "https://github.com/Lostshayan/Chroma_lens",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-26T13:10:02Z",
+      "is_fork": false
+    },
+    {
+      "name": "NutriSnap",
+      "url": "https://github.com/Lostshayan/NutriSnap",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushed_at": "2026-11-22T06:37:13Z",
+      "is_fork": false
+    },
+    {
+      "name": "digital_notice_board",
+      "url": "https://github.com/Lostshayan/digital_notice_board",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-11-10T05:37:08Z",
+      "is_fork": false
+    },
+    {
+      "name": "proxy_webapp",
+      "url": "https://github.com/Lostshayan/proxy_webapp",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushed_at": "2026-07-11T15:40:48Z",
+      "is_fork": false
+    },
+    {
+      "name": "personal-dashboard",
+      "url": "https://github.com/Lostshayan/personal-dashboard",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2026-04-02T16:18:51Z",
+      "is_fork": false
+    },
+    {
+      "name": "Malhar",
+      "url": "https://github.com/Lostshayan/Malhar",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "pushed_at": "2025-10-22T14:36:39Z",
+      "is_fork": false
+    },
+    {
+      "name": "random-quote-machine",
+      "url": "https://github.com/Lostshayan/random-quote-machine",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "pushed_at": "2025-05-19T07:54:34Z",
+      "is_fork": false
+    },
+    {
+      "name": "Simple-login-page",
+      "url": "https://github.com/Lostshayan/Simple-login-page",
+      "description": "",
+      "language": "PHP",
+      "stars": 0,
+      "pushed_at": "2025-05-11T17:31:59Z",
+      "is_fork": false
+    }
+  ],
+  "contribution_levels": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    1,
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "book_links": {
+    "ChromaLens": "https://github.com/Lostshayan/Chroma_lens",
+    "Music": "https://github.com/Lostshayan/Music-app",
+    "Lumina": "https://lumina-eight-indol.vercel.app",
+    "Lofify": "https://github.com/Lostshayan/chill",
+    "Verso": "https://github.com/Lostshayan/Literary-canvas"
+  },
+  "fetched_at": 1798875644.318005,
+  "source": "github-api"
+}

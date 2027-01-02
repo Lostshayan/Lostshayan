@@ -1,0 +1,82 @@
+{
+  "github_username": "Lostshayan",
+  "location": {
+    "name": "Guwahati",
+    "region": "Assam, India",
+    "latitude": 26.1445,
+    "longitude": 91.7362,
+    "timezone": "Asia/Kolkata"
+  },
+  "books": [
+    {
+      "name": "ChromaLens",
+      "spine_color": "#58449c",
+      "shade_color": "#38296b",
+      "highlight_color": "#826cc7",
+      "accent_color": "#7de0ed",
+      "text_color": "#f4f0ff",
+      "icon": "prism",
+      "repo_override": "https://github.com/Lostshayan/Chroma_lens",
+      "live_url": "https://chroma-lens-theta.vercel.app/",
+      "width": 60
+    },
+    {
+      "name": "Music",
+      "spine_color": "#a83856",
+      "shade_color": "#732037",
+      "highlight_color": "#d45d7b",
+      "accent_color": "#ffd480",
+      "text_color": "#fff5f7",
+      "icon": "headphones",
+      "repo_override": "https://github.com/Lostshayan/Music-app",
+      "live_url": "https://lostshayan.github.io/Music-app/",
+      "width": 50
+    },
+    {
+      "name": "Lumina",
+      "spine_color": "#bf7e28",
+      "shade_color": "#875516",
+      "highlight_color": "#e3a64b",
+      "accent_color": "#fff2b3",
+      "text_color": "#fff9e6",
+      "icon": "star",
+      "repo_override": "https://lumina-eight-indol.vercel.app",
+      "live_url": "https://lumina-eight-indol.vercel.app",
+      "width": 48
+    },
+    {
+      "name": "Lofify",
+      "spine_color": "#35756f",
+      "shade_color": "#214d4a",
+      "highlight_color": "#52a199",
+      "accent_color": "#f5c29b",
+      "text_color": "#edf9f7",
+      "icon": "note",
+      "repo_override": "https://github.com/Lostshayan/chill",
+      "live_url": "https://lofify-chi.vercel.app",
+      "width": 48
+    },
+    {
+      "name": "Verso",
+      "spine_color": "#9e5140",
+      "shade_color": "#6e3327",
+      "highlight_color": "#c9745d",
+      "accent_color": "#f7e6c4",
+      "text_color": "#fff5eb",
+      "icon": "book",
+      "repo_override": "https://github.com/Lostshayan/Literary-canvas",
+      "live_url": "https://literary-canvas.vercel.app",
+      "width": 46
+    }
+  ],
+  "notice_board": {
+    "roles": [
+      { "text": "CSE STUDENT", "bg": "#f2e5c9", "pin": "#d64e52" },
+      { "text": "AI/ML DEV", "bg": "#d2ead8", "pin": "#3b8c66" },
+      { "text": "RESEARCHER", "bg": "#d4e4f7", "pin": "#4a73b8" },
+      { "text": "HACKATHONS", "bg": "#f7d9c8", "pin": "#cf6f3e" }
+    ],
+    "achievements_title": "ACHIEVEMENTS",
+    "achievements_note": "4X HACK WIN"
+  }
+}

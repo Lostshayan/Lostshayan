@@ -1,7 +1,26 @@
-<!-- Header Banner -->
+<!-- The Developer's Room Hero -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6366f1&height=200&section=header&text=Shayan%20Chakraborty&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Web%20Developer%20%E2%80%A2%20Hackathon%20Builder%20%E2%80%A2%20Creative%20Technologist&descAlignY=60&descSize=16&animation=fadeIn" width="100%" alt="Shayan Chakraborty Banner" />
+  <a href="https://github.com/Lostshayan">
+    <img src="./developer-room/generated/room.svg" alt="The Developer's Room — Lostshayan" width="100%" />
+  </a>
+  <br />
+  <sub>
+    <b>Bookshelf:</b>
+    <a href="https://github.com/Lostshayan/Music-app">Music</a> ·
+    <a href="https://github.com/Lostshayan/Literary-canvas">Verso</a> ·
+    <a href="https://lumina-eight-indol.vercel.app">Lumina</a> ·
+    <a href="https://github.com/Lostshayan/Chroma_lens">ChromaLens</a> ·
+    <a href="https://github.com/Lostshayan/chill">Lofify</a>
+    &nbsp;|&nbsp;
+    <b>Live:</b>
+    <a href="https://lostshayan.github.io/Music-app/">Music</a> ·
+    <a href="https://literary-canvas.vercel.app">Verso</a> ·
+    <a href="https://chroma-lens-theta.vercel.app/">ChromaLens</a> ·
+    <a href="https://lofify-chi.vercel.app">Lofify</a>
+  </sub>
 </div>
+
+<br />
 
 <!-- Typing Animation -->
 <div align="center">

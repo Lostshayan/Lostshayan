@@ -1,0 +1,4 @@
+# Zero mandatory third-party dependencies!
+# The Developer's Room uses Python 3.10+ standard library only
+# (urllib, json, re, datetime, html, pathlib, argparse)
+# for fast, reliable, zero-bloat GitHub Actions execution.

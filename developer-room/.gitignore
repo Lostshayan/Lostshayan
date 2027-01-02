@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.env
+.env.*
+*.log
+.DS_Store
+.pytest_cache/
+tmp/
+*.png
+!assets/**/*.png
