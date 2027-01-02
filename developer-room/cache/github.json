@@ -2,7 +2,7 @@
   "username": "Lostshayan",
   "profile_url": "https://github.com/Lostshayan",
   "public_repos": 18,
-  "total_contributions": 501,
+  "total_contributions": 502,
   "total_stars": 3,
   "top_languages": [
     "JavaScript",
@@ -10,22 +10,31 @@
     "HTML"
   ],
   "latest_repo": {
-    "name": "UdyamSetu",
-    "url": "https://github.com/Lostshayan/UdyamSetu",
+    "name": "Lostshayan",
+    "url": "https://github.com/Lostshayan/Lostshayan",
     "description": "",
-    "language": "TypeScript",
+    "language": "Python",
     "stars": 0,
-    "pushed_at": "2027-01-02T07:02:21Z",
+    "pushed_at": "2027-01-02T07:47:08Z",
     "is_fork": false
   },
   "latest_commit": {
-    "sha": "3b1d7e9",
-    "message": "Add all 35 Assam districts, Sribhumi rename, and expanded city parser",
+    "sha": "675ccc0",
+    "message": "feat: add The Developer's Room pixel-art SVG to profile README",
     "date": "JAN 02",
-    "repo_name": "UdyamSetu",
-    "url": "https://github.com/Lostshayan/UdyamSetu/commit/3b1d7e9dd85058ce60835ea2209e408e9f7099d4"
+    "repo_name": "Lostshayan",
+    "url": "https://github.com/Lostshayan/Lostshayan/commit/675ccc02793e5b1508d96a78397bd770e15125e2"
   },
   "repos": [
+    {
+      "name": "Lostshayan",
+      "url": "https://github.com/Lostshayan/Lostshayan",
+      "description": "",
+      "language": "Python",
+      "stars": 0,
+      "pushed_at": "2027-01-02T07:47:08Z",
+      "is_fork": false
+    },
     {
       "name": "UdyamSetu",
       "url": "https://github.com/Lostshayan/UdyamSetu",
@@ -33,15 +42,6 @@
       "language": "TypeScript",
       "stars": 0,
       "pushed_at": "2027-01-02T07:02:21Z",
-      "is_fork": false
-    },
-    {
-      "name": "Lostshayan",
-      "url": "https://github.com/Lostshayan/Lostshayan",
-      "description": "",
-      "language": "",
-      "stars": 0,
-      "pushed_at": "2027-01-02T03:49:33Z",
       "is_fork": false
     },
     {
@@ -190,34 +190,34 @@
     }
   ],
   "contribution_levels": [
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    0,
-    0,
-    0,
-    1,
-    1,
-    1,
-    1,
-    1,
+    4,
     2,
     1,
-    0,
-    1,
-    2,
     3,
-    4
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    2,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
   ],
   "book_links": {
     "ChromaLens": "https://github.com/Lostshayan/Chroma_lens",
@@ -226,6 +226,6 @@
     "Lofify": "https://github.com/Lostshayan/chill",
     "Verso": "https://github.com/Lostshayan/Literary-canvas"
   },
-  "fetched_at": 1798875644.318005,
+  "fetched_at": 1798876037.1919358,
   "source": "github-api"
 }
