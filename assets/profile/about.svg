@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="About — git log --graph">
+  <style><![CDATA[
+
+    @keyframes headPulse { 0%,100% { fill: #39d353; } 50% { fill: #7ef294; } }
+    @keyframes lineIn { 0% { opacity: 0.45; } 50% { opacity: 1; } 100% { opacity: 0.45; } }
+    .head { animation: headPulse 2.2s ease-in-out infinite; }
+    
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+  ]]></style>
+  <rect width="900" height="240" rx="14" fill="#060f0b" stroke="#162d22" stroke-width="1.5"/>
+  <rect x="24" y="22" width="5" height="5" rx="1.2" fill="#006d32"/><rect x="31" y="22" width="5" height="5" rx="1.2" fill="#26a641"/><rect x="38" y="22" width="5" height="5" rx="1.2" fill="#39d353"/><rect x="24" y="29" width="5" height="5" rx="1.2" fill="#26a641"/><rect x="31" y="29" width="5" height="5" rx="1.2" fill="#39d353"/><rect x="38" y="29" width="5" height="5" rx="1.2" fill="#006d32"/>
+  <text x="52" y="34" fill="#e6edf3" font-size="18" font-weight="700" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">About</text>
+  <text x="116" y="34" fill="#7d8f86" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">git log --graph</text>
+
+  <rect x="24" y="54" width="852" height="164" rx="10" fill="#08140f" stroke="#162d22" stroke-width="1"/>
+  <text x="44" y="82" fill="#7d8f86" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">$ git log --graph --oneline --decorate</text>
+  <line x1="49.5" y1="110" x2="49.5" y2="196" stroke="#1f4d32" stroke-width="2"/>
+  <rect x="44" y="104" width="11" height="11" rx="2.5" fill="#39d353" class="head"/><text x="68" y="114" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8f10c68</tspan> <tspan fill="#39d353" font-weight="600">(HEAD -&gt; main) </tspan><tspan fill="#e6edf3">Full-Stack Developer · 4× Hackathon Award Winner</tspan></text><text x="852" y="114" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">now</text><rect x="44" y="132" width="11" height="11" rx="2.5" fill="#26a641"/><text x="68" y="142" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8b753e9</tspan> <tspan fill="#e6edf3">Writing TypeScript, Next.js, Python &amp; Rust</tspan></text><text x="852" y="142" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">2027</text><rect x="44" y="160" width="11" height="11" rx="2.5" fill="#26a641"/><text x="68" y="170" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8af7a71</tspan> <tspan fill="#e6edf3">502 contributions in the last year</tspan></text><text x="852" y="170" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">last 12 months</text><rect x="44" y="188" width="11" height="11" rx="2.5" fill="#26a641"/><text x="68" y="198" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">a0c42ab</tspan> <tspan fill="#e6edf3">Longest streak: 44 days</tspan></text><text x="852" y="198" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">2027</text>
+</svg>

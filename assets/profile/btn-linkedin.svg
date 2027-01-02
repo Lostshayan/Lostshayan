@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="74" viewBox="0 0 340 74" role="img" aria-label="LinkedIn">
+  <style><![CDATA[
+
+    @keyframes arrowPulse { 0%,100% { opacity: 0.7; } 50% { opacity: 1; } }
+    .ap { animation: arrowPulse 2.4s ease-in-out infinite; }
+    
+
+  @media (prefers-reduced-motion: reduce) {
+    * { animation: none !important; transition: none !important; }
+  }
+  ]]></style>
+  <rect width="340" height="74" rx="16" fill="#060f0b" stroke="#1d3b2c" stroke-width="1.5"/>
+  <rect x="34" y="19" width="16" height="16" rx="4" fill="#006d32"/><rect x="54" y="19" width="16" height="16" rx="4" fill="#26a641"/><rect x="34" y="39" width="16" height="16" rx="4" fill="#26a641"/><rect x="54" y="39" width="16" height="16" rx="4" fill="#39d353"/>
+  <text x="98" y="45" fill="#e6edf3" font-size="25" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">LinkedIn</text>
+  <rect x="296" y="21" width="4.5" height="4.5" rx="1" fill="#39d353" class="ap"/><rect x="302" y="21" width="4.5" height="4.5" rx="1" fill="#39d353" class="ap"/><rect x="308" y="21" width="4.5" height="4.5" rx="1" fill="#39d353" class="ap"/><rect x="308" y="27" width="4.5" height="4.5" rx="1" fill="#39d353" class="ap"/><rect x="308" y="33" width="4.5" height="4.5" rx="1" fill="#26a641" class="ap"/><rect x="302" y="27" width="4.5" height="4.5" rx="1" fill="#39d353" class="ap"/><rect x="296" y="33" width="4.5" height="4.5" rx="1" fill="#26a641" class="ap"/><rect x="290" y="39" width="4.5" height="4.5" rx="1" fill="#26a641" class="ap"/><rect x="284" y="45" width="4.5" height="4.5" rx="1" fill="#26a641" class="ap"/><rect x="278" y="51" width="4.5" height="4.5" rx="1" fill="#26a641" class="ap"/>
+</svg>
