@@ -1,11 +1,34 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="About — git log --graph">
   <style><![CDATA[
 
-    @keyframes headPulse { 0%,100% { fill: #39d353; } 50% { fill: #7ef294; } }
-    @keyframes lineIn { 0% { opacity: 0.45; } 50% { opacity: 1; } 100% { opacity: 0.45; } }
-    .head { animation: headPulse 2.2s ease-in-out infinite; }
+    @keyframes headPulse { 0%, 100% { fill: #39d353; } 50% { fill: #9effad; } }
+    @keyframes nodeWave {
+      0%, 100% { fill: #0e4429; }
+      30%      { fill: #39d353; }
+      55%      { fill: #26a641; }
+    }
+    @keyframes rowPulse {
+      0%, 100% { opacity: 0.62; }
+      30%      { opacity: 1; }
+      60%      { opacity: 0.85; }
+    }
+    @keyframes stemGlow {
+      0%, 100% { stroke: #1a472d; }
+      50%      { stroke: #39d353; }
+    }
+    @keyframes curBlink { 0%,49% { opacity: 1; } 50%,100% { opacity: 0; } }
+    .head { animation: headPulse 1.6s ease-in-out infinite; }
+    .stem { animation: stemGlow 3.2s ease-in-out infinite; }
+    .acur { animation: curBlink 1.0s steps(1) infinite; }
+    .nd0 { animation: nodeWave 4.0s ease-in-out 0.0s infinite; }
+    .nd1 { animation: nodeWave 4.0s ease-in-out -3.0s infinite; }
+    .nd2 { animation: nodeWave 4.0s ease-in-out -2.0s infinite; }
+    .nd3 { animation: nodeWave 4.0s ease-in-out -1.0s infinite; }
+    .rw0 { animation: rowPulse 4.0s ease-in-out 0.0s infinite; }
+    .rw1 { animation: rowPulse 4.0s ease-in-out -3.0s infinite; }
+    .rw2 { animation: rowPulse 4.0s ease-in-out -2.0s infinite; }
+    .rw3 { animation: rowPulse 4.0s ease-in-out -1.0s infinite; }
     
-
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; }
   }
@@ -17,6 +40,7 @@
 
   <rect x="24" y="54" width="852" height="164" rx="10" fill="#08140f" stroke="#162d22" stroke-width="1"/>
   <text x="44" y="82" fill="#7d8f86" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">$ git log --graph --oneline --decorate</text>
-  <line x1="49.5" y1="110" x2="49.5" y2="196" stroke="#1f4d32" stroke-width="2"/>
-  <rect x="44" y="104" width="11" height="11" rx="2.5" fill="#39d353" class="head"/><text x="68" y="114" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8f10c68</tspan> <tspan fill="#39d353" font-weight="600">(HEAD -&gt; main) </tspan><tspan fill="#e6edf3">Full-Stack Developer · 4× Hackathon Award Winner</tspan></text><text x="852" y="114" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">now</text><rect x="44" y="132" width="11" height="11" rx="2.5" fill="#26a641"/><text x="68" y="142" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8b753e9</tspan> <tspan fill="#e6edf3">Writing TypeScript, Next.js, Python &amp; Rust</tspan></text><text x="852" y="142" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">2027</text><rect x="44" y="160" width="11" height="11" rx="2.5" fill="#26a641"/><text x="68" y="170" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8af7a71</tspan> <tspan fill="#e6edf3">503 contributions in the last year</tspan></text><text x="852" y="170" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">last 12 months</text><rect x="44" y="188" width="11" height="11" rx="2.5" fill="#26a641"/><text x="68" y="198" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">a0c42ab</tspan> <tspan fill="#e6edf3">Longest streak: 44 days</tspan></text><text x="852" y="198" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">2027</text>
+  <rect x="352" y="70" width="7" height="13" rx="1" fill="#39d353" class="acur"/>
+  <line x1="49.5" y1="110" x2="49.5" y2="196" stroke="#26a641" stroke-width="2" class="stem"/>
+  <g class="rw0"><rect x="44" y="104" width="11" height="11" rx="2.5" fill="#39d353" class="head"/><text x="68" y="114" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8f10c68</tspan> <tspan fill="#39d353" font-weight="600">(HEAD -&gt; main) </tspan><tspan fill="#e6edf3">Full-Stack Developer · 4× Hackathon Award Winner</tspan></text><text x="852" y="114" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">now</text></g><g class="rw1"><rect x="44" y="132" width="11" height="11" rx="2.5" fill="#26a641" class="nd1"/><text x="68" y="142" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8b753e9</tspan> <tspan fill="#e6edf3">Writing TypeScript, Next.js, Python &amp; Rust</tspan></text><text x="852" y="142" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">2027</text></g><g class="rw2"><rect x="44" y="160" width="11" height="11" rx="2.5" fill="#26a641" class="nd2"/><text x="68" y="170" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">8af7a71</tspan> <tspan fill="#e6edf3">503 contributions in the last year</tspan></text><text x="852" y="170" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">last 12 months</text></g><g class="rw3"><rect x="44" y="188" width="11" height="11" rx="2.5" fill="#26a641" class="nd3"/><text x="68" y="198" font-size="14" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace"><tspan fill="#39d353">a0c42ab</tspan> <tspan fill="#e6edf3">Longest streak: 44 days</tspan></text><text x="852" y="198" text-anchor="end" fill="#53695e" font-size="13" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">2027</text></g>
 </svg>

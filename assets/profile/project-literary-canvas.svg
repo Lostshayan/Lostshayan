@@ -1,22 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="442" height="132" viewBox="0 0 442 132" role="img" aria-label="Literary-canvas — Verso · Literary social PWA">
   <style><![CDATA[
 
-    @keyframes dotTwinkle { 0%,100% { opacity: 0.72; } 50% { opacity: 1; } }
-    .dt { animation: dotTwinkle 3.2s ease-in-out infinite; }
+    @keyframes cellFlip {
+      0%, 100% { fill: #0e4429; }
+      45%      { fill: #39d353; }
+      70%      { fill: #26a641; }
+    }
+    @keyframes borderPulse {
+      0%, 100% { stroke: #162d22; }
+      50%      { stroke: #245739; }
+    }
+    .card { animation: borderPulse 4.5s ease-in-out 1.2s infinite; }
+    .c0 { animation: cellFlip 2.8s ease-in-out 0.0s infinite; } .c1 { animation: cellFlip 2.8s ease-in-out 0.24s infinite; } .c2 { animation: cellFlip 2.8s ease-in-out 0.48s infinite; } .c3 { animation: cellFlip 2.8s ease-in-out 0.72s infinite; } .c4 { animation: cellFlip 2.8s ease-in-out 0.96s infinite; } .c5 { animation: cellFlip 2.8s ease-in-out 1.2s infinite; } .c6 { animation: cellFlip 2.8s ease-in-out 1.44s infinite; } .c7 { animation: cellFlip 2.8s ease-in-out 1.68s infinite; } .c8 { animation: cellFlip 2.8s ease-in-out 1.92s infinite; }
     
-
   @media (prefers-reduced-motion: reduce) {
     * { animation: none !important; transition: none !important; }
   }
   ]]></style>
-  <rect width="442" height="132" rx="12" fill="#060f0b" stroke="#162d22" stroke-width="1.5"/>
+  <rect width="442" height="132" rx="12" fill="#060f0b" stroke="#162d22" stroke-width="1.5" class="card"/>
   <g transform="translate(22, 24)" fill="none" stroke="#39d353" stroke-width="1.6">
     <path d="M2 2h11v14l-5.5-3L2 16V2z"/>
   </g>
   <text x="46" y="38" fill="#e6edf3" font-size="18" font-weight="700" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">Literary-canvas</text>
   <text x="46" y="58" fill="#53695e" font-size="12" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">github.com/lostshayan/Literary-canvas</text>
   <text x="46" y="79" fill="#7d8f86" font-size="12.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">Verso · Literary social PWA</text>
-  <rect x="390" y="22" width="8" height="8" rx="1.6" fill="#0e4429"/><rect x="400" y="22" width="8" height="8" rx="1.6" fill="#006d32"/><rect x="410" y="22" width="8" height="8" rx="1.6" fill="#26a641" class="dt"/><rect x="390" y="32" width="8" height="8" rx="1.6" fill="#39d353" class="dt"/><rect x="400" y="32" width="8" height="8" rx="1.6" fill="#0e4429"/><rect x="410" y="32" width="8" height="8" rx="1.6" fill="#006d32"/><rect x="390" y="42" width="8" height="8" rx="1.6" fill="#26a641" class="dt"/><rect x="400" y="42" width="8" height="8" rx="1.6" fill="#39d353" class="dt"/><rect x="410" y="42" width="8" height="8" rx="1.6" fill="#0e4429"/>
+  <rect x="390" y="22" width="8" height="8" rx="1.6" fill="#006d32" class="c4"/><rect x="400" y="22" width="8" height="8" rx="1.6" fill="#006d32" class="c5"/><rect x="410" y="22" width="8" height="8" rx="1.6" fill="#006d32" class="c6"/><rect x="390" y="32" width="8" height="8" rx="1.6" fill="#006d32" class="c7"/><rect x="400" y="32" width="8" height="8" rx="1.6" fill="#006d32" class="c8"/><rect x="410" y="32" width="8" height="8" rx="1.6" fill="#006d32" class="c0"/><rect x="390" y="42" width="8" height="8" rx="1.6" fill="#006d32" class="c1"/><rect x="400" y="42" width="8" height="8" rx="1.6" fill="#006d32" class="c2"/><rect x="410" y="42" width="8" height="8" rx="1.6" fill="#006d32" class="c3"/>
   <rect x="22" y="102" width="9" height="9" rx="2" fill="#f1e05a"/>
   <text x="38" y="111" fill="#7d8f86" font-size="12.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">JavaScript</text>
   <text x="418" y="111" text-anchor="end" fill="#7d8f86" font-size="12.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace">★ 0</text>
